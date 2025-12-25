@@ -12,7 +12,7 @@ Objectif : générer automatiquement une **légende textuelle** à partir d’un
 - **ResNet50 pré-entraîné (ImageNet)** utilisé comme extracteur de caractéristiques (couches FC retirées).
 - **Freeze** des poids du CNN pour accélérer l’entraînement et stabiliser le modèle.
 - **Module d’attention** calculant un vecteur de contexte à partir des features convolutionnelles et de l’état caché.
-- **LSTMWithAttention** : LSTM personnalisé intégrant le contexte attentionnel dans les portes (i, f, o, c).
+- **LSTMWithAttention** : LSTM personnalisé intégrant le contexte attentionnel dans les portes.
 - **Scheduler StepLR** + suivi avec **TensorBoard**.
 
 ## Contenu du dépôt
